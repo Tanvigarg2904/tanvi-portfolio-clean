@@ -31,13 +31,17 @@ const Hero = () => {
 
         {/* Main heading */}
         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 sm:mb-6 animate-slide-up">
-          <span className="block text-foreground">Hi, I am</span>
+          <span className="block text-foreground">Hi, I'm</span>
           <span className="block text-gradient-primary font-poppins mt-2">Tanvi Aggarwal</span>
         </h1>
 
         {/* Subheading */}
         <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground mb-6 sm:mb-8 animate-slide-up font-medium px-4">
-          B.Tech CSE Student | Future Full-Stack Developer | AI Enthusiast
+          Java Backend Developer | Data Science with Machine Learning Learner | CSE Student (2023–2027)
+        </p>
+
+        <p className="text-base sm:text-lg text-muted-foreground mb-6 sm:mb-8 animate-slide-up px-4 max-w-3xl mx-auto">
+          I build efficient backend systems, data-driven solutions, and user-focused applications. Driven by consistency and curiosity, I create impactful digital experiences.
         </p>
 
         {/* CTA Buttons */}

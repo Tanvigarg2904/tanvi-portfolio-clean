@@ -10,85 +10,85 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: 'E-Commerce Website',
-      category: 'Full-Stack',
-      description: 'A modern, responsive e-commerce platform built with MERN stack',
-      fullDescription: 'A comprehensive e-commerce solution featuring user authentication, product catalog, shopping cart, payment integration, and admin dashboard. Built with React.js frontend, Node.js/Express.js backend, and MongoDB database. Includes features like product search, filtering, user reviews, and order management.',
+      title: 'College Management System',
+      category: 'Backend',
+      description: 'System for managing student data, faculty modules, and admin operations',
+      fullDescription: 'A comprehensive college management solution handling student enrollment, faculty administration, course management, and administrative operations. Built with Java backend using JDBC for database connectivity with MySQL. Features include secure data handling, efficient query management, and modular architecture for scalability.',
       image: '/placeholder.svg',
-      technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Stripe API', 'JWT'],
+      technologies: ['Java', 'JDBC', 'MySQL'],
       status: 'completed',
-      githubUrl: 'https://github.com/tanvi-aggarwal/ecommerce-website',
-      liveUrl: 'https://tanvi-ecommerce.vercel.app',
-      year: '2024'
+      githubUrl: 'https://github.com/tanvi-aggarwal/college-management',
+      liveUrl: '',
+      year: '2025'
     },
     {
       id: 2,
-      title: 'Banking System Website',
-      category: 'Full-Stack',
-      description: 'Secure banking application with transaction simulation',
-      fullDescription: 'A sophisticated banking system simulator with secure authentication, account management, transaction processing, and financial analytics. Features include multi-factor authentication, encrypted data storage, transaction history, and real-time balance updates. Built with focus on security and user experience.',
+      title: 'Banking System',
+      category: 'Backend',
+      description: 'Secure simulation of banking operations such as deposits, withdrawals, and balance checks',
+      fullDescription: 'A sophisticated banking system simulator with secure account management, transaction processing, and balance tracking. Built with Java backend using JDBC and MySQL database. Features include robust error handling, transaction validation, secure authentication, and real-time balance updates with focus on data integrity and security.',
       image: '/placeholder.svg',
-      technologies: ['React.js', 'Node.js', 'MySQL', 'JWT', 'Bcrypt', 'Chart.js'],
+      technologies: ['Java', 'JDBC', 'MySQL'],
       status: 'completed',
       githubUrl: 'https://github.com/tanvi-aggarwal/banking-system',
-      liveUrl: 'https://tanvi-banking.vercel.app',
-      year: '2024'
+      liveUrl: '',
+      year: '2025'
     },
     {
       id: 3,
-      title: 'AI Chatbot Assistant',
-      category: 'AI/ML',
-      description: 'Intelligent chatbot using OpenAI APIs and natural language processing',
-      fullDescription: 'An advanced AI-powered chatbot that can understand context, provide intelligent responses, and learn from user interactions. Features include natural language processing, sentiment analysis, conversation memory, and integration with various APIs for enhanced functionality.',
+      title: 'Student Result Analyzer',
+      category: 'Data Science',
+      description: 'Automated analysis and visualization of student result data',
+      fullDescription: 'A comprehensive data analysis tool built with Python for processing and visualizing student academic results. Uses Pandas for data manipulation, NumPy for calculations, and Matplotlib for creating insightful charts and graphs. Automates result processing, generates performance reports, identifies trends, and provides statistical analysis of student performance data.',
       image: '/placeholder.svg',
-      technologies: ['Python', 'OpenAI API', 'React.js', 'FastAPI', 'PostgreSQL', 'WebSocket'],
-      status: 'in-progress',
-      githubUrl: 'https://github.com/tanvi-aggarwal/ai-chatbot',
+      technologies: ['Python', 'Pandas', 'Matplotlib'],
+      status: 'completed',
+      githubUrl: 'https://github.com/tanvi-aggarwal/result-analyzer',
       liveUrl: '',
-      year: '2024'
+      year: '2025'
     },
     {
       id: 4,
       title: 'Portfolio Website',
       category: 'Frontend',
-      description: 'Modern, animated portfolio showcasing my projects and skills',
-      fullDescription: 'This very website! A modern, responsive portfolio built with React, TypeScript, and Tailwind CSS. Features smooth animations, interactive elements, glassmorphism design, and optimized performance. Includes contact form integration, SEO optimization, and mobile-first responsive design.',
+      description: 'A clean and responsive portfolio showcasing my skills and experience',
+      fullDescription: 'This very website! A modern, responsive portfolio built with HTML, CSS, and JavaScript. Features clean design, smooth animations, interactive elements, and mobile-first responsive layout. Showcases projects, skills, and professional experience with optimized performance and SEO-friendly structure.',
       image: '/placeholder.svg',
-      technologies: ['React.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Vercel'],
+      technologies: ['HTML', 'CSS', 'JavaScript'],
       status: 'completed',
       githubUrl: 'https://github.com/tanvi-aggarwal/portfolio',
       liveUrl: 'https://tanvi-aggarwal.vercel.app',
-      year: '2024'
+      year: '2025'
     },
     {
       id: 5,
-      title: 'College Management System',
-      category: 'Full-Stack',
-      description: 'Comprehensive system for managing college operations and student data',
-      fullDescription: 'A complete college management solution handling student enrollment, course management, faculty administration, grade tracking, and communication. Features role-based access control, automated notifications, report generation, and dashboard analytics for administrators, faculty, and students.',
+      title: 'E-Commerce API Backend',
+      category: 'Backend',
+      description: 'Backend API system for products, orders, and user authentication',
+      fullDescription: 'A robust e-commerce backend API built with Java Spring Boot and MySQL. Handles product catalog management, order processing, user authentication, and secure payment integration. Features RESTful API design, JWT authentication, data validation, and efficient database operations for seamless e-commerce functionality.',
       image: '/placeholder.svg',
-      technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.io', 'PDF.js'],
-      status: 'upcoming',
-      githubUrl: '',
+      technologies: ['Java', 'Spring Boot', 'MySQL'],
+      status: 'completed',
+      githubUrl: 'https://github.com/tanvi-aggarwal/ecommerce-api',
       liveUrl: '',
-      year: '2024'
+      year: '2026'
     },
     {
       id: 6,
-      title: 'Smart Task Manager',
-      category: 'AI/ML',
-      description: 'AI-powered productivity app with intelligent task prioritization',
-      fullDescription: 'An intelligent task management application that uses machine learning to prioritize tasks, predict completion times, and suggest optimal work schedules. Features include natural language task input, smart categorization, productivity analytics, and integration with calendar applications.',
+      title: 'Machine Learning Prediction Model',
+      category: 'Data Science',
+      description: 'Predictive analytics for real-world datasets',
+      fullDescription: 'A Machine Learning project for building predictive models on real-world datasets. Built with Python and Scikit-Learn, implements various ML algorithms including regression, classification, and clustering. Features comprehensive data preprocessing, feature engineering, model training, hyperparameter tuning, and performance evaluation.',
       image: '/placeholder.svg',
-      technologies: ['React.js', 'Python', 'TensorFlow', 'FastAPI', 'PostgreSQL', 'Redis'],
-      status: 'upcoming',
-      githubUrl: '',
+      technologies: ['Python', 'Scikit-Learn'],
+      status: 'completed',
+      githubUrl: 'https://github.com/tanvi-aggarwal/ml-prediction',
       liveUrl: '',
-      year: '2024'
+      year: '2026'
     }
   ];
 
-  const categories = ['All', 'Full-Stack', 'AI/ML', 'Frontend'];
+  const categories = ['All', 'Backend', 'Data Science', 'Frontend'];
   const [activeCategory, setActiveCategory] = useState('All');
 
   const filteredProjects = activeCategory === 'All' 
@@ -131,7 +131,7 @@ const Projects = () => {
           </h2>
           <div className="w-24 h-1 bg-gradient-neon mx-auto rounded-full mb-8"></div>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            A showcase of my technical projects, from full-stack applications to AI-powered solutions.
+            A showcase of my backend systems, data science projects, and web development work.
           </p>
         </div>
 

@@ -7,23 +7,23 @@ const About = () => {
       icon: GraduationCap,
       title: 'B.Tech Computer Science & Engineering',
       subtitle: 'University Institute of Science and Technology, Kurukshetra University',
-      year: '2022 - 2026',
-      description: 'Currently in 3rd Year, focusing on Full-Stack Development and AI/ML'
+      year: '2023 - 2027',
+      description: 'Currently in 3rd Year'
     },
     {
       type: 'internship',
       icon: Briefcase,
-      title: 'Full-Stack Development Intern',
-      subtitle: 'Tech Startup (Upcoming)',
-      year: '2024',
-      description: 'Working on MERN stack projects and implementing AI solutions'
+      title: 'Software Development Intern',
+      subtitle: 'Hausse (OCPD Pvt. Ltd.)',
+      year: '2025',
+      description: 'Completed an IT internship focused on backend tasks, documentation, and internal system workflows. Improved understanding of industry practices, teamwork, structured problem solving, and professional communication.'
     },
     {
       type: 'achievement',
       icon: Award,
       title: 'Academic Excellence',
       subtitle: 'Consistent High Performer',
-      year: '2022-2024',
+      year: '2023-2025',
       description: 'Maintained excellent academic record while building practical projects'
     }
   ];
@@ -39,28 +39,47 @@ const About = () => {
           <div className="w-24 h-1 bg-gradient-neon mx-auto rounded-full mb-8"></div>
         </div>
 
+        {/* Stats Section */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16 animate-fade-in">
+          {[
+            { number: "2+", label: "Years of Learning" },
+            { number: "5+", label: "Technologies Mastered" },
+            { number: "10+", label: "Projects Built" },
+            { number: "100%", label: "Dedication to Growth" }
+          ].map((stat, index) => (
+            <div 
+              key={index} 
+              className="glass rounded-xl p-6 border border-primary/20 hover:glow-primary transition-all duration-300 text-center animate-slide-up"
+              style={{ animationDelay: `${index * 100}ms` }}
+            >
+              <div className="text-3xl md:text-4xl font-bold text-gradient-primary mb-2">
+                {stat.number}
+              </div>
+              <div className="text-sm text-muted-foreground">
+                {stat.label}
+              </div>
+            </div>
+          ))}
+        </div>
+
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Left column - Description */}
           <div className="animate-slide-up">
             <div className="glass rounded-2xl p-8 border border-primary/20 hover:glow-primary transition-all duration-500">
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                Hello! I'm <span className="text-primary font-semibold">Tanvi Aggarwal</span>, a passionate and ambitious Computer Science and Engineering student currently in my 3rd year at the University Institute of Science and Technology, Kurukshetra University. With a strong foundation in programming, web development, and artificial intelligence, I am driven by the vision of creating intelligent, user-friendly, and aesthetically powerful digital solutions.
+                Hello! I'm <span className="text-primary font-semibold">Tanvi Aggarwal</span>, a passionate and driven Computer Science and Engineering student (2023–2027) at UIET, Kurukshetra University. I specialize in <span className="text-primary font-semibold">Java backend development</span>, <span className="text-primary font-semibold">SQL databases</span>, and <span className="text-primary font-semibold">Data Science with Machine Learning</span>. I focus on building efficient, reliable, and practical digital solutions.
               </p>
               
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                My expertise spans across the <span className="text-secondary font-semibold">MERN stack</span> (MongoDB, Express.js, React.js, Node.js) along with hands-on experience in <span className="text-accent font-semibold">AI and machine learning</span> tools such as Python, TensorFlow, and PyTorch. I enjoy combining technical depth with creativity, designing websites and applications that are not only functional but also visually striking and intuitive.
+                I have worked on backend systems, data analysis tools, automation projects, and web solutions including E-commerce systems, Banking platforms, College management systems, AI-based productivity tools, and data-driven applications. My approach combines clean architecture with logical design to build systems that are both scalable and user-friendly.
               </p>
 
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                I have worked on projects like an E-commerce Website, Banking System Website, and I am currently exploring AI-powered applications including intelligent chatbots and management systems. Each project reflects my curiosity, consistency, and commitment to learning new technologies while applying them in real-world problem-solving.
-              </p>
-
-              <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                Beyond coding, I am deeply passionate about <span className="text-neon font-semibold">UI/UX design</span> and believe that technology is at its best when it is inclusive, accessible, and delightful to use. My goal is to continuously evolve as a developer and innovator, contributing to meaningful projects that bridge the gap between creativity and technology.
+                My technical focus currently includes <span className="text-primary font-semibold">Java, JDBC, MySQL, Python, Pandas, NumPy, Scikit-Learn</span>, and real-world ML model building. I enjoy solving meaningful problems, understanding data deeply, and delivering solutions that create value.
               </p>
 
               <p className="text-lg text-muted-foreground leading-relaxed">
-                If you're looking for someone who is eager to learn, adapt, and build impactful digital experiences, let's connect and collaborate!
+                I'm consistent, disciplined, and always eager to learn more. If you're looking for someone who brings backend development ability along with data-driven thinking, I'm ready to contribute.
               </p>
             </div>
           </div>
